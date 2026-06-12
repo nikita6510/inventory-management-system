@@ -1,0 +1,32 @@
+[
+    {
+        "transaction_id": "T1",
+        "product_id": "P1001",
+        "product_name": "Laptop",
+        "transaction_type": "sale",
+        "quantity": 5,
+        "unit_price": 40000.0,
+        "total_amount": 200000.0,
+        "timestamp": "2026-06-12 09:51:11.091176"
+    },
+    {
+        "transaction_id": "T2",
+        "product_id": "P1005",
+        "product_name": "Tshirt",
+        "transaction_type": "purchase",
+        "quantity": 5,
+        "unit_price": 999.0,
+        "total_amount": 4995.0,
+        "timestamp": "2026-06-12 09:51:47.681766"
+    },
+    {
+        "transaction_id": "T3",
+        "product_id": "P1006",
+        "product_name": "Cricket Bat",
+        "transaction_type": "sale",
+        "quantity": 8,
+        "unit_price": 2500.0,
+        "total_amount": 20000.0,
+        "timestamp": "2026-06-12 10:00:28.782226"
+    }
+]

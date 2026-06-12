@@ -1,0 +1,7 @@
+Product Id,Name,Brand,Category,Price,Stock,Supplier
+P1003,Notebook,Classmate,Stationery,50.0,100,Gujarat Stationers
+P1005,Tshirt,Puma,Clothing,999.0,30,Puma India
+P1002,Smartphone,Samsung,Electronics,25000.0,20,Samsung India
+P1001,Laptop,Dell,Electronics,40000.0,15,Dell India
+P1006,Cricket Bat,SG,Sports,2500.0,12,SG Sports
+P1004,Rice Bag,Fortune,Grocery,1300.0,5,Adani Wilmar

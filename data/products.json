@@ -1,0 +1,74 @@
+[
+    {
+        "product_id": "P1001",
+        "name": "Laptop",
+        "brand": "Dell",
+        "category": "Electronics",
+        "price": 40000.0,
+        "stock": 15,
+        "minimum_stock": 5,
+        "supplier": "Dell India",
+        "status": "In Stock",
+        "date_added": "2026-06-12 09:59:51.786870"
+    },
+    {
+        "product_id": "P1002",
+        "name": "Smartphone",
+        "brand": "Samsung",
+        "category": "Electronics",
+        "price": 25000.0,
+        "stock": 20,
+        "minimum_stock": 5,
+        "supplier": "Samsung India",
+        "status": "In Stock",
+        "date_added": "2026-06-12 09:59:51.786908"
+    },
+    {
+        "product_id": "P1003",
+        "name": "Notebook",
+        "brand": "Classmate",
+        "category": "Stationery",
+        "price": 50.0,
+        "stock": 100,
+        "minimum_stock": 20,
+        "supplier": "Gujarat Stationers",
+        "status": "In Stock",
+        "date_added": "2026-06-12 09:59:51.786913"
+    },
+    {
+        "product_id": "P1004",
+        "name": "Rice Bag",
+        "brand": "Fortune",
+        "category": "Grocery",
+        "price": 1300.0,
+        "stock": 5,
+        "minimum_stock": 10,
+        "supplier": "Adani Wilmar",
+        "status": "Low Stock",
+        "date_added": "2026-06-12 09:59:51.786917"
+    },
+    {
+        "product_id": "P1005",
+        "name": "Tshirt",
+        "brand": "Puma",
+        "category": "Clothing",
+        "price": 999.0,
+        "stock": 30,
+        "minimum_stock": 8,
+        "supplier": "Puma India",
+        "status": "In Stock",
+        "date_added": "2026-06-12 09:59:51.786920"
+    },
+    {
+        "product_id": "P1006",
+        "name": "Cricket Bat",
+        "brand": "SG",
+        "category": "Sports",
+        "price": 2500.0,
+        "stock": 4,
+        "minimum_stock": 3,
+        "supplier": "SG Sports",
+        "status": "In Stock",
+        "date_added": "2026-06-12 09:59:51.786923"
+    }
+]
